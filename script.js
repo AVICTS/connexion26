@@ -423,7 +423,7 @@ function openCompetitionModal(index) {
     modalTitle.textContent = competition.title;
     modalDescription.textContent = competition.description;
 
-    registrationDeadline.textContent = "14 DECEMBER 2026";
+    registrationDeadline.textContent = "20 DECEMBER 2026";
 
     competitionDeadlineLabel.textContent =
         competition.competitionLabel;
@@ -548,4 +548,3 @@ if (competitionModal) {
 }
 
 console.log("CONEXION'26 SYSTEM INITIALISED.");
-
