@@ -274,7 +274,7 @@ const competitions = [
             "Challenge your ICT knowledge and compete with talented students from across Sri Lanka.",
 
         competitionLabel: "ONLINE QUIZ DATE",
-        competitionDate: "20 DECEMBER 2026",
+        competitionDate: "30 DECEMBER 2026",
 
         participation: "Teams of up to 5 members",
         method: "Two online quiz rounds",
