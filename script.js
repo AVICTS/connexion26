@@ -281,7 +281,7 @@ const competitions = [
 
         guidelines: [
             "The competition consists of two rounds.",
-            "The preliminary online quiz will be held on 20 December 2026.",
+            "The preliminary online quiz will be held on 30 December 2026.",
             "Qualified teams will compete during the main event.",
             "Each round contains 30 multiple-choice questions.",
             "Each school may register only one team.",
@@ -307,6 +307,7 @@ const competitions = [
         method: "Online PowerPoint submission",
 
         guidelines: [
+            "Theme: Reprogram Their Perspective",
             "The presentation must explore the simulation hypothesis.",
             "Only PowerPoint (.ppt or .pptx) files are accepted.",
             "The presentation must contain a maximum of 10 slides.",
@@ -356,9 +357,12 @@ const competitions = [
         method: "Online submission",
 
         guidelines: [
-            "Create an original poster based on the official competition theme.",
-            "Ensure that your design is clear, creative and visually effective.",
-            "Follow the official submission instructions."
+            "Theme: Render Reality Outside the Simulation.",
+            "The design must use a 4:5 aspect ratio.",
+            "Accepted format: PNG, JPG, JPEG, PDF.",
+            "Maximum file size: 10 MB.",
+            "Use the filename format: AV_YourName_Poster.",
+            "The design must be the participant’s original work."
         ],
 
         submission: true
@@ -378,9 +382,11 @@ const competitions = [
         method: "Online submission",
 
         guidelines: [
-            "Create an original logo based on the official competition theme.",
-            "Your design should communicate its concept effectively.",
-            "Follow the official submission instructions."
+            "Theme: Digital Identity-Designing the Symbols of Tomorrow.",
+            "Accepted format: PNG, JPG, JPEG, PDF.",
+            "Maximum file size: 10 MB.",
+            "Use the filename format: AV_YourName_Logo.",
+            "The design must be the participant’s original work."
         ],
 
         submission: true
@@ -400,9 +406,12 @@ const competitions = [
         method: "Online submission",
 
         guidelines: [
-            "Write an original article based on the official competition theme.",
-            "Ensure that your article is clear, informative and well structured.",
-            "Follow the official submission instructions."
+            "Theme: The Simulation Hypothesis.",
+            "Accepted format: PDF.",
+            "Maximum Words Count: 600.",
+            "Use the filename format: AV_YourName_Logo.",
+            "The article must be the participant’s original work.",
+            "Zero tolerance for Plagiarism"
         ],
 
         submission: true
