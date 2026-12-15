@@ -432,7 +432,7 @@ function openCompetitionModal(index) {
     modalTitle.textContent = competition.title;
     modalDescription.textContent = competition.description;
 
-    registrationDeadline.textContent = "20 DECEMBER 2026";
+    registrationDeadline.textContent = "25 DECEMBER 2026";
 
     competitionDeadlineLabel.textContent =
         competition.competitionLabel;
