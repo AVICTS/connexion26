@@ -351,7 +351,7 @@ const competitions = [
             "Express bold ideas through visual communication and imaginative digital design.",
 
         competitionLabel: "SUBMISSION DEADLINE",
-        competitionDate: "Please refer to the official competition guidelines.",
+        competitionDate: "31 DECEMBER 2026",
 
         participation: "Individual participation",
         method: "Online submission",
@@ -376,7 +376,7 @@ const competitions = [
             "Create distinctive visual identities that communicate ideas through design.",
 
         competitionLabel: "SUBMISSION DEADLINE",
-        competitionDate: "Please refer to the official competition guidelines.",
+        competitionDate: "31 DECEMBER 2026",
 
         participation: "Individual participation",
         method: "Online submission",
@@ -400,7 +400,7 @@ const competitions = [
             "Explore the world of technology through insightful research and creative writing.",
 
         competitionLabel: "SUBMISSION DEADLINE",
-        competitionDate: "Please refer to the official competition guidelines.",
+        competitionDate: "31 DECEMBER 2026",
 
         participation: "Individual participation",
         method: "Online submission",
